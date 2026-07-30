@@ -1,0 +1,14 @@
+C:\Users\THAMIZHE\OneDrive\Desktop\2nd exp\bin\Debug\net10.0\2nd exp.exe
+C:\Users\THAMIZHE\OneDrive\Desktop\2nd exp\bin\Debug\net10.0\2nd exp.deps.json
+C:\Users\THAMIZHE\OneDrive\Desktop\2nd exp\bin\Debug\net10.0\2nd exp.runtimeconfig.json
+C:\Users\THAMIZHE\OneDrive\Desktop\2nd exp\bin\Debug\net10.0\2nd exp.dll
+C:\Users\THAMIZHE\OneDrive\Desktop\2nd exp\bin\Debug\net10.0\2nd exp.pdb
+C:\Users\THAMIZHE\OneDrive\Desktop\2nd exp\obj\Debug\net10.0\2nd exp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\THAMIZHE\OneDrive\Desktop\2nd exp\obj\Debug\net10.0\2nd exp.AssemblyInfoInputs.cache
+C:\Users\THAMIZHE\OneDrive\Desktop\2nd exp\obj\Debug\net10.0\2nd exp.AssemblyInfo.cs
+C:\Users\THAMIZHE\OneDrive\Desktop\2nd exp\obj\Debug\net10.0\2nd exp.csproj.CoreCompileInputs.cache
+C:\Users\THAMIZHE\OneDrive\Desktop\2nd exp\obj\Debug\net10.0\2nd exp.dll
+C:\Users\THAMIZHE\OneDrive\Desktop\2nd exp\obj\Debug\net10.0\refint\2nd exp.dll
+C:\Users\THAMIZHE\OneDrive\Desktop\2nd exp\obj\Debug\net10.0\2nd exp.pdb
+C:\Users\THAMIZHE\OneDrive\Desktop\2nd exp\obj\Debug\net10.0\2nd exp.genruntimeconfig.cache
+C:\Users\THAMIZHE\OneDrive\Desktop\2nd exp\obj\Debug\net10.0\ref\2nd exp.dll
